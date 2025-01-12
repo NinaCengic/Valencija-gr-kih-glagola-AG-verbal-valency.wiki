@@ -1,1 +1,0 @@
-# StruGLaTex 2 (institucijski projekt 11-935-1011, 2024.)
