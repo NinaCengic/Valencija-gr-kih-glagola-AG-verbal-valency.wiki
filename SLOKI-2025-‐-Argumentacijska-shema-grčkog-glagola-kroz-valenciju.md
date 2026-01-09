@@ -1,0 +1,1 @@
+U tijeku 2025. na projektu SLOKI nastavlja se lingvistička analiza argumentacijske sheme grčkog glagola kojoj se pristupa s aspekta valencije.
