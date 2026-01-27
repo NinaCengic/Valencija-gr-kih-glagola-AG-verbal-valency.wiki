@@ -30,7 +30,6 @@ quote: Citat.
 
 words: Popis riječi. Sadrži elemente: word.
 
- 
 word: Riječ. Označeni su:
 	@id: redoslijed unutar rečenice,
 	@form: oblik unutar rečenice,
